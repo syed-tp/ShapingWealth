@@ -1,0 +1,12 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Private info (API Keys)
+.env
+
+# OS-specific files
+.DS_Store
+
+# Streamlit logs
+.streamlit/
